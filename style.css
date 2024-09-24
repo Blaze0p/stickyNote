@@ -1,0 +1,57 @@
+.draggable {
+    width: 20%;
+    min-height: 6.5em;
+    margin: 1rem 0 0 1rem;
+    background-color: #29e;
+    color: white;
+    border-radius: 0.75em;
+    padding: 4%;
+    touch-action: none;
+    user-select: none;
+  }
+
+  .sticky {
+    width: 200px;
+    height: 200px;
+    background-color: #ffff88;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    padding: 10px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sticky textarea {
+    border: none;
+    width: 100%;
+    height: calc(100% - 30px); /* Adjust based on your button height */
+    border: none;
+    background: transparent;
+    resize: none;
+    font-family: Arial, sans-serif;
+    padding: 5px;
+    margin-top: 30px; /* Space for buttons */
+    box-sizing: border-box;
+}
+
+.buttons{
+  display: flex;
+  justify-content: right;
+  align-items:flex-start;
+  gap: 10px;
+}
+textarea {
+  border: none; /* Remove the border */
+  background: transparent; /* Make background transparent */
+  resize: none; /* Optional: prevent resizing */
+  outline: none; /* Remove outline when focused */
+  width: 100%; /* Ensure it takes full width */
+  height: 100%; /* Ensure it takes full height */
+}
+
+textarea:focus {
+  background: transparent; /* Keep it transparent on focus */
+}
