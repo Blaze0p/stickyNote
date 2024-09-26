@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
   resizeBtn.addEventListener('click', () => {
     isResizeEnabled = !isResizeEnabled;
-    resizeBtn.textContent = isResizeEnabled ? "Resize Disable" : "Resize Enable";
+    resizeBtn.textContent = isResizeEnabled ? "Resize enable" : "Resize disable";
     console.log(resizeBtn.textContent);
     saveData();
   });
